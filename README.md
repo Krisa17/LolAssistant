@@ -1,5 +1,34 @@
 # LoL Assistant
 
-Assistant de League of Legends: perfil LP, champ select con recomendaciones, overlay in-game y análisis post-partida.
+Asistente de escritorio para **League of Legends** (y TFT): perfil y LP, selección de campeón con recomendaciones, overlay en partida, análisis post-partida y más. Interfaz en español, tema "liquid glass" y auto-actualización integrada.
 
-Las releases se publican con Velopack (pk upload github).
+## Descargar
+
+**[⬇ Descargar la última versión](https://github.com/Krisa17/LolAssistant/releases/latest/download/LoLAssistant-win-Setup.exe)**
+
+- **Windows 10/11 (x64)** — la app es autocontenida, **no necesita .NET ni runtimes**.
+- El instalador pesa ~74 MB y se instala **en tu perfil, sin permisos de administrador**.
+- Crea accesos directos en el Escritorio y el Menú Inicio, con desinstalador incluido.
+
+## Auto-actualización
+
+Una vez instalada, la app **se actualiza sola**: comprueba nuevas versiones al abrirla y cada 6 horas, las descarga en segundo plano (solo lo que cambia) y las aplica automáticamente al reiniciar. Puedes ver el estado en **Ajustes → MANTENIMIENTO → ACTUALIZACIONES** o forzar la comprobación con el botón "Buscar actualización ahora".
+
+## Funciones principales
+
+- **Perfil**: LP por cola con gráfico, historial de partidas, drafts y rivales, pool de campeones, informes de parche y cuenta favorita.
+- **Pre-Game**: recomendaciones OP.GG en champ select (runas, build, orden de habilidades), análisis por línea, composición de equipo y auto-aceptar ready check. Soporta **ARAM, ARAM: Caos, Arena y Grieta** con datos por modo en caché persistente.
+- **In-Game**: overlay de estadísticas en vivo (CS, KP, objetivos, cronómetro), panel de hechizos con timers y notificaciones de objetivos. Se ajusta solo al estado del juego y consume muy poco en partida.
+- **Post-Game**: análisis de la partida, revisión de muertes, LP tracker y resumen local.
+- **TFT**: perfil, historial y composiciones (selector LoL | TFT en la cabecera).
+- **Ajustes → MANTENIMIENTO**: registro de rendimiento, precalentamiento de datos de modos y control de actualizaciones.
+
+## Notas
+
+- Los datos de la app viven en `%APPDATA%\LoLAssistant` — desinstalar no borra tu historial ni ajustes.
+- Funciona mejor con el **cliente de League of Legends abierto** (lee datos locales del juego y de la LCU/Live Client API); sin cliente abierto muestra lo último guardado.
+- Para reportar un problema, la app tiene **Ajustes → Exportar diagnóstico** (logs + versión en un .zip sin credenciales).
+
+## Novedades
+
+El catálogo de cambios está dentro de la app: **etiqueta de versión (cabecera) → "Novedades"**.
