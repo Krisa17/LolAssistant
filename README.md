@@ -1,5 +1,9 @@
 # LoL Assistant
 
+[![Versión](https://img.shields.io/github/v/release/Krisa17/LolAssistant?label=versi%C3%B3n&color=E2B24C)](https://github.com/Krisa17/LolAssistant/releases)
+[![Plataforma](https://img.shields.io/badge/plataforma-Windows%2010%2F11%20x64-0078D4)]()
+[![Descargas](https://img.shields.io/github/downloads/Krisa17/LolAssistant/total?label=descargas&color=58B7D4)](https://github.com/Krisa17/LolAssistant/releases)
+
 Asistente de escritorio para **League of Legends** (y TFT): perfil y LP, selección de campeón con recomendaciones, overlay en partida, análisis post-partida y más. Interfaz en español, tema "liquid glass" y auto-actualización integrada.
 
 ## Descargar
