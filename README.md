@@ -16,7 +16,11 @@ Asistente de escritorio para **League of Legends** (y TFT): perfil y LP, selecci
 
 ## Auto-actualización
 
+Disponible **desde la v0.28.0-beta.2** (instalada con el Setup.exe de Velopack). Desde la **v0.31.0-beta.1** funciona sin configuración: la app busca nuevas versiones en GitHub Releases por defecto.
+
 Una vez instalada, la app **se actualiza sola**: comprueba nuevas versiones al abrirla y cada 6 horas, las descarga en segundo plano (solo lo que cambia) y las aplica automáticamente al reiniciar. Puedes ver el estado en **Ajustes → MANTENIMIENTO → ACTUALIZACIONES** o forzar la comprobación con el botón "Buscar actualización ahora".
+
+> **¿Tienes una versión anterior a 0.31 y la auto-actualización no responde?** En esas versiones había que crear a mano el archivo `%APPDATA%\LoLAssistant\update_feed.txt` con la URL del repositorio, y la comprobación podía quedarse colgada en "Comprobando…". La forma más simple es **descargar la última versión** con el botón de arriba e instalarla encima — no se pierde ningún dato (viven en `%APPDATA%\LoLAssistant`). A partir de ahí las actualizaciones son automáticas.
 
 ## Funciones principales
 
